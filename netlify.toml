@@ -3,6 +3,7 @@
   publish = ".next"
 
 [build.environment]
+  NODE_VERSION = "24.22.1"
   NETLIFY_NEXT_PLUGIN_SKIP = "true"
 
 [[plugins]]
